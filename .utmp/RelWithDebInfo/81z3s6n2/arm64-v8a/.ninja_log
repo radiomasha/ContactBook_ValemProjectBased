@@ -1,0 +1,23 @@
+# ninja log v5
+1414	1488	1763311822658848629	/Users/mariia/Documents/UNITY/ContactBook_ValemBased/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/81z3s6n2/obj/arm64-v8a/libgame.so	c64019b280a9eb2e
+2	1325	1763311822493670114	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8c63774297004c7a
+3	1146	1763311822315497691	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	22a933e6f10b52cf
+1	1137	1763311822305713216	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	58099ad67f24aea6
+1	1097	1763311822265075143	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f90e1dea1472c0db
+2	1075	1763311822242133217	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	1147e2acef25180a
+3	1051	1763311822216840151	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	33f88ce9c8cd51e1
+1	1414	1763311822582544888	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	102eda9abd0d1d15
+503	780	1763311821947785441	/Users/mariia/Documents/UNITY/ContactBook_ValemBased/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/81z3s6n2/obj/arm64-v8a/libswappywrapper.so	9b9d2ebd4308c540
+3	1091	1763311822258816482	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	49af2a28daefeb2
+4	502	1763311821671467105	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	4047b03c2ce8868f
+12	827	1763383175085617506	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	4047b03c2ce8868f
+827	1191	1763383175457838967	/Users/mariia/Documents/UNITY/ContactBook_ValemBased/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/81z3s6n2/obj/arm64-v8a/libswappywrapper.so	9b9d2ebd4308c540
+10	1309	1763383175573355271	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	33f88ce9c8cd51e1
+9	1329	1763383175593376861	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	1147e2acef25180a
+8	1347	1763383175608859675	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f90e1dea1472c0db
+10	1347	1763383175610534450	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	49af2a28daefeb2
+9	1400	1763383175664947844	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	58099ad67f24aea6
+11	1401	1763383175665312057	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	22a933e6f10b52cf
+9	1570	1763383175836208061	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8c63774297004c7a
+12	1651	1763383175916699302	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	102eda9abd0d1d15
+1651	1719	1763383175987188310	/Users/mariia/Documents/UNITY/ContactBook_ValemBased/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/81z3s6n2/obj/arm64-v8a/libgame.so	c64019b280a9eb2e

@@ -1,0 +1,1 @@
+/Users/mariia/Documents/UNITY/ContactBook_ValemBased/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/81z3s6n2/obj/arm64-v8a

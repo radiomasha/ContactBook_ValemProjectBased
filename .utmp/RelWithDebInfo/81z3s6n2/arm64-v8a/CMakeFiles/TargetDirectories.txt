@@ -1,0 +1,8 @@
+/Users/mariia/Documents/UNITY/ContactBook_ValemBased/.utmp/RelWithDebInfo/81z3s6n2/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/mariia/Documents/UNITY/ContactBook_ValemBased/.utmp/RelWithDebInfo/81z3s6n2/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/mariia/Documents/UNITY/ContactBook_ValemBased/.utmp/RelWithDebInfo/81z3s6n2/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/Users/mariia/Documents/UNITY/ContactBook_ValemBased/.utmp/RelWithDebInfo/81z3s6n2/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/Users/mariia/Documents/UNITY/ContactBook_ValemBased/.utmp/RelWithDebInfo/81z3s6n2/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
+/Users/mariia/Documents/UNITY/ContactBook_ValemBased/.utmp/RelWithDebInfo/81z3s6n2/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+/Users/mariia/Documents/UNITY/ContactBook_ValemBased/.utmp/RelWithDebInfo/81z3s6n2/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+/Users/mariia/Documents/UNITY/ContactBook_ValemBased/.utmp/RelWithDebInfo/81z3s6n2/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir
